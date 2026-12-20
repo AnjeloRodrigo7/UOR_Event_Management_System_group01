@@ -29,3 +29,12 @@ The website uses the root-level `about.html`, `events.html`, and `contact.html` 
 | R.W.M.I. Wijetillake (SC/CS/2025/14957) | About / information page |
 | K.W.M.P.R. Weerasingha (SC/CS/2025/14959) | Events / services page |
 | P.D. Lakmuthu (SC/CS/2025/14960) | Contact / registration page |
+
+## How to Run with Docker
+1. Install and start [Docker Desktop](https://docker.com).
+2. Download or clone this repository and open a terminal inside the folder.
+3. Build the image:
+   `docker build -t my-website .`
+4. Run the container:
+   `docker run -d -p 8080:80 my-website`
+5. Open `http://localhost:8080` in your browser.
